@@ -1,0 +1,5 @@
+.cache/
+db.json
+.venv/
+.env
+__pycache__/
